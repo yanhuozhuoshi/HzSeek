@@ -1,0 +1,204 @@
+{
+  "@@locale": "zh",
+  "appName": "HzSeek",
+  "appSlogan": "寻频，寻静",
+  "appDescription": "寻找那个精确的赫兹数值",
+
+  "permissionTitle": "需要麦克风权限",
+  "permissionDesc": "HzSeek 需要访问您的麦克风来检测吉他弦的音高。没有麦克风权限，调音器无法工作。",
+  "permissionDenied": "麦克风权限已被永久拒绝，请在应用设置中手动开启。",
+  "permissionGrant": "授权麦克风",
+  "permissionRequesting": "请求中…",
+  "permissionNoAccess": "无权限则无法调音——麦克风是必需的。",
+  "openSettings": "打开设置",
+
+  "onboardingMicTitle": "麦克风权限",
+  "onboardingMicDesc": "HzSeek 使用麦克风来聆听您的吉他并检测音高。请在弹窗中授权麦克风权限。",
+  "onboardingPlayTitle": "弹奏单音",
+  "onboardingPlayDesc": "每次只拨动一根弦。为获得最佳效果，请用手指或拨片弹奏干净的单音，避免其他弦同时发声。",
+  "onboardingGaugeTitle": "读取表盘",
+  "onboardingGaugeDesc": "指针显示您的偏差。当指针居中在绿色区域（±5音分）时，表示弦已调准。您还会感受到短促的振动。",
+  "onboardingStartTitle": "准备调音！",
+  "onboardingStartDesc": "在底部选择一根弦，或在设置中启用自动检测。让我们找到完美的音准！",
+  "skip": "跳过",
+  "next": "下一步",
+  "startTuning": "开始调音",
+
+  "navTuner": "调音",
+  "navSettings": "设置",
+  "navMetronome": "节拍器",
+
+  "stringLabel": "{name}",
+  "@stringLabel": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "centsDisplay": "{cents} 音分",
+  "@centsDisplay": {
+    "placeholders": {
+      "cents": { "type": "String" }
+    }
+  },
+  "hzDisplay": "{freq} Hz",
+  "@hzDisplay": {
+    "placeholders": {
+      "freq": { "type": "String" }
+    }
+  },
+  "noSignal": "-- Hz",
+
+  "settingsTitle": "设置",
+  "settingsTheme": "主题",
+  "settingsThemeMode": "主题模式",
+  "settingsThemeSystem": "跟随系统",
+  "settingsThemeLight": "浅色",
+  "settingsThemeDark": "深色",
+  "settingsTuning": "调音",
+  "settingsReferenceA4": "参考音 A4",
+  "settingsVibration": "振动反馈",
+  "settingsVibrationDesc": "调准时振动（±5音分）",
+  "settingsAutoDetect": "自动弦识别",
+  "settingsAutoDetectDesc": "自动检测弹奏的是哪根弦",
+  "settingsAbout": "关于",
+  "settingsAboutVersion": "v1.0.0\n寻频，寻静。",
+  "settingsLanguage": "语言",
+
+  "instrumentGuitar": "吉他",
+  "instrumentUkulele": "尤克里里",
+  "instrumentSelect": "选择乐器",
+
+  "presetStandard": "标准 EADGBE",
+  "presetDropD": "Drop D",
+  "presetOpenG": "Open G",
+  "presetDadgad": "DADGAD",
+  "presetUkuleleStandard": "标准 GCEA",
+  "presetCustom": "自定义",
+
+  "themeModeDialogTitle": "主题模式",
+  "referenceDialogTitle": "参考音 A4 频率",
+  "languageDialogTitle": "选择语言",
+  "languageZh": "简体中文",
+  "languageEn": "English",
+
+  "strobeMode": "频闪模式",
+  "gaugeMode": "指针模式",
+  "modeSwitch": "切换模式",
+
+  "historyTitle": "调音记录",
+  "historyEmpty": "暂无调音记录",
+  "historyPreset": "预设：{name}",
+  "@historyPreset": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "historyAvgDeviation": "平均偏差：{deviation} 音分",
+  "@historyAvgDeviation": {
+    "placeholders": {
+      "deviation": { "type": "String" }
+    }
+  },
+
+  "referenceTone": "参考音",
+  "referenceToneStop": "停止",
+  "referenceTonePlaying": "正在播放 {freq}Hz",
+  "@referenceTonePlaying": {
+    "placeholders": {
+      "freq": { "type": "int" }
+    }
+  },
+
+  "customTuningTitle": "自定义调弦",
+  "customTuningSave": "保存预设",
+  "customTuningName": "预设名称",
+  "customTuningStringFreq": "{index}弦频率 (Hz)",
+  "@customTuningStringFreq": {
+    "placeholders": {
+      "index": { "type": "int" }
+    }
+  },
+  "customTuningDelete": "删除",
+  "customTuningAdd": "添加自定义调弦",
+
+  "volumeTooLow": "请增大弹奏音量",
+  "volumeLabel": "音量",
+
+  "metronomeTitle": "节拍器",
+  "metronomeBpm": "BPM",
+  "metronomeStart": "开始",
+  "metronomeStop": "停止",
+  "metronomeTimeSignature": "拍号",
+  "metronomeTime44": "4/4",
+  "metronomeTime34": "3/4",
+  "metronomeTime68": "6/8",
+
+  "metroTimbre": "音色",
+  "metroTimbreElectronic": "电子音",
+  "metroTimbreClassic": "经典机械",
+  "metroTimbreWood": "木质打击",
+  "metroTimbreDrum": "鼓机风格",
+  "metroPresetTitle": "节拍预设",
+  "metroCustomTitle": "自定义节拍",
+  "metroCustomAdd": "添加自定义",
+  "metroCustomEdit": "编辑节拍",
+  "metroCustomName": "名称",
+  "metroCustomBeats": "拍数",
+  "metroCustomBeatEdit": "点击编辑强弱",
+  "metroBeatAccent": "强",
+  "metroBeatMedium": "次强",
+  "metroBeatWeak": "弱",
+  "metroBeatMute": "静音",
+  "metroSave": "保存",
+  "metroDelete": "删除",
+
+  "metroTs24": "2/4",
+  "metroTs34": "3/4",
+  "metroTs44": "4/4",
+  "metroTs54": "5/4",
+  "metroTs68": "6/8",
+  "metroTs78": "7/8",
+  "metroTs98": "9/8",
+  "metroTs128": "12/8",
+  "metroWaltz": "华尔兹",
+  "metroMarch": "进行曲",
+  "metroSamba": "桑巴",
+  "metroRumba": "伦巴",
+
+  "metroTs24Desc": "进行曲风格，律动清晰",
+  "metroTs34Desc": "华尔兹风格，优雅摇摆",
+  "metroTs44Desc": "最常见的流行/摇滚节拍",
+  "metroTs54Desc": "奇数拍，前卫摇滚感",
+  "metroTs68Desc": "复合拍，浪漫悠扬",
+  "metroTs78Desc": "不规则奇数拍，紧张推进感",
+  "metroTs98Desc": "3个三连音组，流动宽广",
+  "metroTs128Desc": "4个三连音组，布鲁斯慢曲",
+  "metroWaltzDesc": "维也纳华尔兹，优雅流畅",
+  "metroMarchDesc": "军乐进行曲，铿锵有力",
+  "metroSambaDesc": "欢快热情，弹性切分感",
+  "metroRumbaDesc": "伦巴舞曲，慢速性感",
+
+  "themeSettings": "主题设置",
+  "tunerSettings": "调音设置",
+  "languageSettings": "语言设置",
+  "themeLight": "浅色",
+  "themeDark": "深色",
+  "themeFreshGreen": "清新绿",
+  "themeNoblePurple": "尊贵紫",
+  "themeCandyPink": "糖果粉",
+  "themeCustom": "自定义",
+  "customThemeTitle": "自定义主题",
+  "customThemePickPrimary": "选择主色调",
+  "previewEffect": "效果预览",
+  "previewBg": "背景色",
+  "previewPrimary": "主色调",
+  "previewAccent": "强调色",
+  "previewText": "文字色",
+  "previewGlass": "毛玻璃",
+  "applyCustomTheme": "应用自定义主题",
+  "selectA4Freq": "选择 A4 频率",
+  "confirm": "确认",
+  "cancel": "取消",
+  "historyClearAll": "清除全部",
+  "historyClearConfirm": "确定要删除所有调音记录吗？"
+}

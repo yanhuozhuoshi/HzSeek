@@ -1,0 +1,204 @@
+{
+  "@@locale": "en",
+  "appName": "HzSeek",
+  "appSlogan": "Seek the hertz, find the harmony.",
+  "appDescription": "Find the exact frequency and achieve perfect tuning",
+
+  "permissionTitle": "Microphone Access Required",
+  "permissionDesc": "HzSeek needs access to your microphone to detect the pitch of your guitar strings. Without microphone access, the tuner cannot function.",
+  "permissionDenied": "Microphone permission was permanently denied. Please enable it in app settings.",
+  "permissionGrant": "Grant Microphone Access",
+  "permissionRequesting": "Requesting…",
+  "permissionNoAccess": "No permission, no tuning — microphone is essential.",
+  "openSettings": "Open Settings",
+
+  "onboardingMicTitle": "Microphone Access",
+  "onboardingMicDesc": "HzSeek uses your microphone to listen to your guitar and detect the pitch. Please grant microphone permission when prompted.",
+  "onboardingPlayTitle": "Play a Single Note",
+  "onboardingPlayDesc": "Pluck one string at a time. For best results, use your finger or a pick to play a clean, single note without other strings ringing.",
+  "onboardingGaugeTitle": "Read the Gauge",
+  "onboardingGaugeDesc": "The needle shows how far off you are. When the needle is centered in the green zone (±5 cents), your string is in tune. You'll also feel a short vibration.",
+  "onboardingStartTitle": "Ready to Tune!",
+  "onboardingStartDesc": "Select a string at the bottom, or enable auto-detection in settings. Let's find that perfect pitch!",
+  "skip": "Skip",
+  "next": "Next",
+  "startTuning": "Start Tuning",
+
+  "navTuner": "Tuner",
+  "navSettings": "Settings",
+  "navMetronome": "Metronome",
+
+  "stringLabel": "{name}",
+  "@stringLabel": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "centsDisplay": "{cents} cents",
+  "@centsDisplay": {
+    "placeholders": {
+      "cents": { "type": "String" }
+    }
+  },
+  "hzDisplay": "{freq} Hz",
+  "@hzDisplay": {
+    "placeholders": {
+      "freq": { "type": "String" }
+    }
+  },
+  "noSignal": "-- Hz",
+
+  "settingsTitle": "Settings",
+  "settingsTheme": "Theme",
+  "settingsThemeMode": "Theme Mode",
+  "settingsThemeSystem": "Follow System",
+  "settingsThemeLight": "Light",
+  "settingsThemeDark": "Dark",
+  "settingsTuning": "Tuning",
+  "settingsReferenceA4": "Reference A4",
+  "settingsVibration": "Vibration Feedback",
+  "settingsVibrationDesc": "Vibrate when in tune (±5 cents)",
+  "settingsAutoDetect": "Auto String Detection",
+  "settingsAutoDetectDesc": "Automatically detect which string is played",
+  "settingsAbout": "About",
+  "settingsAboutVersion": "v1.0.0\nSeek the hertz, find the harmony.",
+  "settingsLanguage": "Language",
+
+  "instrumentGuitar": "Guitar",
+  "instrumentUkulele": "Ukulele",
+  "instrumentSelect": "Select Instrument",
+
+  "presetStandard": "Standard EADGBE",
+  "presetDropD": "Drop D",
+  "presetOpenG": "Open G",
+  "presetDadgad": "DADGAD",
+  "presetUkuleleStandard": "Standard GCEA",
+  "presetCustom": "Custom",
+
+  "themeModeDialogTitle": "Theme Mode",
+  "referenceDialogTitle": "Reference A4 Frequency",
+  "languageDialogTitle": "Select Language",
+  "languageZh": "简体中文",
+  "languageEn": "English",
+
+  "strobeMode": "Strobe Mode",
+  "gaugeMode": "Gauge Mode",
+  "modeSwitch": "Switch Mode",
+
+  "historyTitle": "Tuning History",
+  "historyEmpty": "No tuning records yet",
+  "historyPreset": "Preset: {name}",
+  "@historyPreset": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "historyAvgDeviation": "Avg deviation: {deviation} cents",
+  "@historyAvgDeviation": {
+    "placeholders": {
+      "deviation": { "type": "String" }
+    }
+  },
+
+  "referenceTone": "Reference Tone",
+  "referenceToneStop": "Stop",
+  "referenceTonePlaying": "Playing {freq}Hz",
+  "@referenceTonePlaying": {
+    "placeholders": {
+      "freq": { "type": "int" }
+    }
+  },
+
+  "customTuningTitle": "Custom Tuning",
+  "customTuningSave": "Save Preset",
+  "customTuningName": "Preset Name",
+  "customTuningStringFreq": "String {index} Freq (Hz)",
+  "@customTuningStringFreq": {
+    "placeholders": {
+      "index": { "type": "int" }
+    }
+  },
+  "customTuningDelete": "Delete",
+  "customTuningAdd": "Add Custom Tuning",
+
+  "volumeTooLow": "Please play louder",
+  "volumeLabel": "Volume",
+
+  "metronomeTitle": "Metronome",
+  "metronomeBpm": "BPM",
+  "metronomeStart": "Start",
+  "metronomeStop": "Stop",
+  "metronomeTimeSignature": "Time Signature",
+  "metronomeTime44": "4/4",
+  "metronomeTime34": "3/4",
+  "metronomeTime68": "6/8",
+
+  "metroTimbre": "Timbre",
+  "metroTimbreElectronic": "Electronic",
+  "metroTimbreClassic": "Classic",
+  "metroTimbreWood": "Wood",
+  "metroTimbreDrum": "Drum Machine",
+  "metroPresetTitle": "Beat Presets",
+  "metroCustomTitle": "Custom Beat",
+  "metroCustomAdd": "Add Custom",
+  "metroCustomEdit": "Edit Beat",
+  "metroCustomName": "Name",
+  "metroCustomBeats": "Beats",
+  "metroCustomBeatEdit": "Tap to edit",
+  "metroBeatAccent": "Accent",
+  "metroBeatMedium": "Medium",
+  "metroBeatWeak": "Weak",
+  "metroBeatMute": "Mute",
+  "metroSave": "Save",
+  "metroDelete": "Delete",
+
+  "metroTs24": "2/4",
+  "metroTs34": "3/4",
+  "metroTs44": "4/4",
+  "metroTs54": "5/4",
+  "metroTs68": "6/8",
+  "metroTs78": "7/8",
+  "metroTs98": "9/8",
+  "metroTs128": "12/8",
+  "metroWaltz": "Waltz",
+  "metroMarch": "March",
+  "metroSamba": "Samba",
+  "metroRumba": "Rumba",
+
+  "metroTs24Desc": "March style, clear rhythm",
+  "metroTs34Desc": "Waltz style, elegant swing",
+  "metroTs44Desc": "Most common pop/rock beat",
+  "metroTs54Desc": "Odd meter, progressive rock",
+  "metroTs68Desc": "Compound time, romantic flow",
+  "metroTs78Desc": "Irregular meter, driving tension",
+  "metroTs98Desc": "3 triplet groups, flowing",
+  "metroTs128Desc": "4 triplet groups, blues ballad",
+  "metroWaltzDesc": "Viennese waltz, elegant flow",
+  "metroMarchDesc": "Military march, powerful beat",
+  "metroSambaDesc": "Upbeat, syncopated groove",
+  "metroRumbaDesc": "Rumba dance, slow and sensual",
+
+  "themeSettings": "Theme Settings",
+  "tunerSettings": "Tuner Settings",
+  "languageSettings": "Language Settings",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "themeFreshGreen": "Fresh Green",
+  "themeNoblePurple": "Noble Purple",
+  "themeCandyPink": "Candy Pink",
+  "themeCustom": "Custom",
+  "customThemeTitle": "Custom Theme",
+  "customThemePickPrimary": "Pick Primary Color",
+  "previewEffect": "Preview",
+  "previewBg": "Background",
+  "previewPrimary": "Primary",
+  "previewAccent": "Accent",
+  "previewText": "Text",
+  "previewGlass": "Glass",
+  "applyCustomTheme": "Apply Custom Theme",
+  "selectA4Freq": "Select A4 Frequency",
+  "confirm": "Confirm",
+  "cancel": "Cancel",
+  "historyClearAll": "Clear All",
+  "historyClearConfirm": "Are you sure you want to delete all tuning records?"
+}

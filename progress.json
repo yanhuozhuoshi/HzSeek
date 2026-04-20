@@ -1,0 +1,92 @@
+{
+  "project": "HzSeek",
+  "lastUpdated": "2026-04-16",
+  "tasks": [
+    {
+      "id": "1.1", "name": "Flutter项目初始化与权限配置", "status": "completed"
+    },
+    {
+      "id": "1.2", "name": "音频采集模块实现", "status": "completed"
+    },
+    {
+      "id": "1.3", "name": "YIN音高检测算法实现", "status": "completed"
+    },
+    {
+      "id": "1.4", "name": "调音器主页面UI（指针表盘）", "status": "completed"
+    },
+    {
+      "id": "1.5", "name": "集成音频采集与音高检测，实时更新UI", "status": "completed"
+    },
+    {
+      "id": "1.6", "name": "深色/浅色主题跟随系统", "status": "completed"
+    },
+    {
+      "id": "1.7", "name": "存储用户设置", "status": "completed"
+    },
+    {
+      "id": "1.8", "name": "首次引导教程", "status": "completed"
+    },
+    {
+      "id": "i18n", "name": "国际化支持（简体中文+英文，默认中文）", "status": "completed",
+      "details": [
+        "Added flutter_localizations + intl dependencies",
+        "Created l10n.yaml config with zh as template",
+        "Created app_zh.arb and app_en.arb with 50+ strings",
+        "Generated S class via flutter gen-l10n",
+        "Added language setting to SettingsProvider",
+        "Updated all 6 pages + 1 widget to use S.of(context)!",
+        "Language picker in Settings (简体中文 / English)"
+      ]
+    },
+    {
+      "id": "2.1", "name": "特殊调弦预设（Drop D, Open G, DADGAD）", "status": "completed",
+      "details": ["Already implemented in MVP, verified with i18n names"]
+    },
+    {
+      "id": "2.2", "name": "自动弦识别功能（含防抖）", "status": "completed",
+      "details": [
+        "Auto-detect logic with 30-cent threshold",
+        "300ms debounce on same-string switches",
+        "Manual selection resets debounce timer"
+      ]
+    },
+    {
+      "id": "2.3", "name": "频闪模式（Strobe Tuner）", "status": "completed",
+      "details": [
+        "Created strobe_display.dart with CustomPainter",
+        "Rotating stripe pattern driven by cents deviation",
+        "Speed proportional to |cents|, direction by sign",
+        "SegmentedButton to switch Gauge/Strobe mode",
+        "IN TUNE / SHARP / FLAT status labels"
+      ]
+    },
+    {
+      "id": "2.4", "name": "调音历史记录", "status": "completed",
+      "details": [
+        "Created tuning_record.dart model with toJson/fromJson",
+        "Created history_provider.dart with SharedPreferences",
+        "Created history_page.dart with record list",
+        "Added History tab to bottom navigation",
+        "Clear all with confirmation dialog"
+      ]
+    },
+    {
+      "id": "2.5", "name": "播放参考音A4", "status": "completed",
+      "details": [
+        "Added audioplayers dependency",
+        "Created reference_tone_service.dart with sine wave generation",
+        "Reference tone button on tuner page",
+        "Play/stop toggle, uses referenceA4 frequency"
+      ]
+    },
+    {
+      "id": "2.6", "name": "自定义调弦保存", "status": "completed",
+      "details": [
+        "Created custom_tuning_provider.dart with SharedPreferences",
+        "Created custom_tuning_page.dart with 6 frequency sliders",
+        "Save/delete custom presets",
+        "Entry in Settings page"
+      ]
+    }
+  ]
+}
